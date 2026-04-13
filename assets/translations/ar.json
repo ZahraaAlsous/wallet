@@ -1,0 +1,52 @@
+{
+  "titleAppBarCategory": "التصنيفات",
+  "addCategory": "إضافة تصنيف",
+  "categoryName": "اسم التصنيف",
+  "cancel": "إلغاء",
+  "add": "إضافة",
+  "category_expenses": "مصاريف فئة ",
+  "validatt_null": "الرجاء إدخال قيمة",
+
+  "income": "مدخول",
+  "add_income": "إضافة مدخول",
+  "income_title": "عنوان الدخل",
+  "select_date": "انقر لاختيار التاريخ",
+  "amount": "المبلغ",
+  "invalid_amount": "يرجى إدخال مبلغ صحيح",
+
+  "home": "الرئيسيية",
+  "current_balance": "رصيدك الحالي",
+  "total_income": "إجمالي المدخلات",
+  "total_expenses": "إجمالي النفقات",
+
+  "expenses": "نفقات",
+
+  "add_expenses": "نفقة",
+  "add_expense": "إضافة نفقة",
+  "title_expense": "عنوان النفقة",
+  "hint_expense": "ادخل عنوان النفقة",
+  "select_category": "اختار تصنيف",
+  "validate_category" : "يرجى اختيار تصنيف",
+
+  "settings": "الإعدادات",
+  "change_language": "تغيير اللغة",
+  "developed_by": "تم التطوير بواسطة",
+  "app_version": "إصدار التطبيق",
+  "Zahraa_Alsous" : "زهراء الصوص",
+
+  "debt_message": "أنت مديون.. 😔 تذكر أن القرش الأبيض ينفع في اليوم الأسود",
+  "welcome_message": "أهلاً بك في رحلتك المالية.. كل نجاح يبدأ بخطوة، وهذه خطوتك الأولى ✨",
+  "edge_message": "أنت على الحافة.. ⚖️ احذر من الخطوة القادمة",
+  "excellent_savings": "ممتاز! 👍 أنت تدخر أكثر مما تنفق.. مستقبلك مضمون",
+  "good_savings": "جيد 🌟 أنت تسير على الطريق الصحيح.. استمر بالتوفير",
+  "caution_message": "حذر ⚠️ مصروفاتك قريبة من دخلك.. انتبه للميزانية",
+  "welcome_additional": "ابدأ رحلتك المالية.. خطوة بخطوة تصل إلى القمة",
+  "alert_90_percent": "🚨 تنبيه: أنت تنفق ٩٠٪ من دخلك! حان وقت التغيير",
+  "tip_70_percent": "💡 نصيحة: حاول تخفيض مصروفاتك إلى ٦٠٪ من دخلك",
+  "improving_50_percent": "✨ تحسن: أنت على الطريق الصحيح للاستقرار المالي",
+  "excellent_50_percent": "🏆 ممتاز: أنت تدخر أكثر من ٥٠٪ من دخلك!",
+
+  "financial_status": "حالتك المالية",
+  "balance": "رصيد",
+  "savings_rate": "نسبة الادخار"
+}

@@ -1,0 +1,53 @@
+{
+  "titleAppBarCategory": "Category",
+  "addCategory": "Add Category",
+  "categoryName": "Category Name",
+  "cancel": "Cancel",
+  "add": "Add",
+  "category_expenses": " Category Expenses ",
+
+  "validatt_null": "Please enter a value",
+
+  "income": "Income",
+  "add_income": "Add Income",
+  "income_title": "Income Title",
+  "select_date": "Click to select date",
+  "amount": "Amount",
+  "invalid_amount": "Please enter a valid amount",
+
+  "home": "Home",
+  "current_balance": "Current Balance",
+  "total_income": "Total Income",
+  "total_expenses": "Total Expenses",
+
+  "expenses": "Expense",
+
+  "add_expenses": "Add",
+  "add_expense": "Add Expense",
+  "title_expense": "Expense Title",
+  "hint_expense": "Enter expense title",
+  "select_category": "Select category",
+  "validate_category": "Please select a category",
+
+  "settings": "Settings",
+  "change_language": "Change Language",
+  "developed_by": "Developed by",
+  "app_version": "App Version",
+  "Zahraa_Alsous": "Zahraa Alsous",
+
+  "debt_message": "You are in debt.. 😔 Remember that every penny saved is a penny earned",
+  "welcome_message": "Welcome to your financial journey.. Every success starts with a step, and this is your first step ✨",
+  "edge_message": "You are on the edge.. ⚖️ Be careful of the next step",
+  "excellent_savings": "Excellent! 👍 You save more than you spend.. Your future is secure",
+  "good_savings": "Good 🌟 You are on the right path.. Keep saving",
+  "caution_message": "Caution ⚠️ Your expenses are close to your income.. Watch your budget",
+  "welcome_additional": "Start your financial journey.. Step by step you reach the top",
+  "alert_90_percent": "🚨 Alert: You spend 90% of your income! It's time for a change",
+  "tip_70_percent": "💡 Tip: Try to reduce your expenses to 60% of your income",
+  "improving_50_percent": "✨ Improving: You are on the right path to financial stability",
+  "excellent_50_percent": "🏆 Excellent: You save more than 50% of your income!",
+
+  "financial_status": "Your Financial Status",
+  "balance": "Balance",
+  "savings_rate": "Savings Rate"
+}
